@@ -1,0 +1,141 @@
+import {
+  Wrench,
+  Zap,
+  Flame,
+  Hammer,
+  Paintbrush,
+  Building2,
+  KeyRound,
+  Thermometer,
+} from "lucide-react";
+
+export const categories = [
+  {
+    id: "plomero",
+    label: "Plomero",
+    icon: Wrench,
+    description: "Reparaciones de cañerías, griferías y desagües",
+  },
+  {
+    id: "electricista",
+    label: "Electricista",
+    icon: Zap,
+    description: "Instalaciones eléctricas y reparaciones",
+  },
+  {
+    id: "gasista",
+    label: "Gasista",
+    icon: Flame,
+    description: "Instalación y mantenimiento de gas",
+  },
+  {
+    id: "carpintero",
+    label: "Carpintero",
+    icon: Hammer,
+    description: "Muebles a medida y reparaciones",
+  },
+  {
+    id: "pintor",
+    label: "Pintor",
+    icon: Paintbrush,
+    description: "Pintura interior y exterior",
+  },
+  {
+    id: "albanil",
+    label: "Albañil",
+    icon: Building2,
+    description: "Construcción y reformas",
+  },
+  {
+    id: "cerrajero",
+    label: "Cerrajero",
+    icon: KeyRound,
+    description: "Apertura de puertas y cambio de cerraduras",
+  },
+  {
+    id: "aire",
+    label: "Aire Acondicionado",
+    icon: Thermometer,
+    description: "Instalación y mantenimiento de AC",
+  },
+];
+
+export const professionals = [
+  {
+    id: 1,
+    name: "Carlos Rodríguez",
+    title: "Plomero Profesional",
+    category: "plomero",
+    rating: 4.9,
+    reviews: 127,
+    jobs: 245,
+    location: "Palermo, CABA",
+    radius: "15km",
+    price: 2500,
+    description:
+      "Plomero profesional con más de 15 años de experiencia. Especializado en reparaciones de emergencia y renovaciones de baños completos.",
+    verified: true,
+    available: true,
+    tags: ["Emergencias 24/7", "Instalaciones", "Mantenimiento"],
+  },
+  {
+    id: 2,
+    name: "María González",
+    title: "Electricista Matriculada",
+    category: "electricista",
+    rating: 4.8,
+    reviews: 89,
+    jobs: 178,
+    location: "Belgrano, CABA",
+    radius: "20km",
+    price: 3000,
+    description:
+      "Electricista matriculada con amplia experiencia en instalaciones residenciales y comerciales. Trabajo con garantía.",
+    verified: true,
+    available: true,
+    tags: ["Tableros", "Domótica", "Luminarias"],
+  },
+  {
+    id: 3,
+    name: "Roberto Fernández",
+    title: "Gasista Matriculado",
+    category: "gasista",
+    rating: 5,
+    reviews: 201,
+    jobs: 312,
+    location: "Caballito, CABA",
+    radius: "25km",
+    price: 3500,
+    description:
+      "Gasista matriculado. Instalaciones, reparaciones y mantenimiento preventivo de sistemas de gas natural y envasado.",
+    verified: true,
+    available: false,
+    tags: ["Gasista", "Certificaciones", "24/7"],
+  },
+  {
+    id: 4,
+    name: "Ana Martínez",
+    title: "Pintora Profesional",
+    category: "pintor",
+    rating: 4.7,
+    reviews: 64,
+    jobs: 96,
+    location: "Recoleta, CABA",
+    radius: "10km",
+    price: 2000,
+    description:
+      "Pintora profesional especializada en técnicas decorativas y acabados de alta calidad. Trabajo limpio y prolijo.",
+    verified: true,
+    available: true,
+    tags: ["Interior", "Exterior", "Enduido"],
+  },
+];
+
+export const avatarColors = [
+  { bg: "bg-slate-100", text: "text-slate-700" },
+  { bg: "bg-blue-100", text: "text-blue-700" },
+  { bg: "bg-teal-100", text: "text-teal-700" },
+  { bg: "bg-amber-100", text: "text-amber-700" },
+  { bg: "bg-indigo-100", text: "text-indigo-700" },
+  { bg: "bg-rose-100", text: "text-rose-700" },
+];

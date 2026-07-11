@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #1e293b;
+  --color-brand-accent: #0891b2;
+  --color-brand-accent-hover: #155e75;
+  --color-brand-bg-light: #f1f5f9;
+  --color-brand-surface: #ffffff;
+  --color-brand-text-primary: #1f2937;
+  --color-brand-text-secondary: #64748b;
+
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
